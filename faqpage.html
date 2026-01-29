@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Richfield Chairs</title>
+    <link rel="stylesheet" href="./faqpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="faq-container">
+        <div class="faq-header">
+            <h1>Frequently Asked Questions</h1>
+            <p>Everything you need to know about our premium seating and delivery.</p>
+        </div>
+
+        <div class="faq-content">
+            <div class="faq-item">
+                <button class="faq-question">
+                    What materials are used in Richfield Chairs?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>We use premium, sustainably sourced materials including top-grain Italian leather, high-density memory foam for lumbar support, and reinforced steel or solid oak frames depending on the model.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do you offer a warranty on your furniture?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, all Richfield chairs come with a 5-year limited warranty covering structural defects and a 2-year warranty on fabric and leather upholstery.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How long does shipping take?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Standard shipping typically takes 5-7 business days. Custom-made "Signature Series" chairs may take up to 3 weeks as they are built to order.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is assembly required?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Most of our chairs ship 90% assembled. You will typically only need to attach the base to the seat using the included premium tool kit. It usually takes less than 10 minutes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-footer">
+            <p>Still have questions? <a href="contact.html">Contact our support team</a></p>
+        </div>
+    </section>
+
+    <script>
+        // Simple JavaScript to make the accordion work
+        const accordionBtns = document.querySelectorAll(".faq-question");
+
+        accordionBtns.forEach((btn) => {
+            btn.addEventListener("click", function () {
+                this.classList.toggle("active");
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector("i");
+
+                if (answer.style.maxHeight) {
+                    answer.style.maxHeight = null;
+                    icon.style.transform = "rotate(0deg)";
+                } else {
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+                    icon.style.transform = "rotate(180deg)";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
